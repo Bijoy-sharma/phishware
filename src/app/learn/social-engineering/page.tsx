@@ -204,21 +204,21 @@ export default function SocialEngineeringLessonPage() {
       href: "/learn/social-engineering/psychology",
     },
     {
-      title: "Phishing and Spear Phishing",
-      href: "#",
-    },
-    {
-      title: "Vishing, Smishing and QR Phishing",
-      href: "#",
-    },
-    {
-      title: "Pretexting and Impersonation",
-      href: "#",
-    },
-    {
-      title: "Baiting and Quid Pro Quo",
-      href: "#",
-    },
+  title: "Phishing and Spear Phishing",
+  href: "/learn/social-engineering/phishing",
+},
+{
+  title: "Vishing, Smishing and QR Phishing",
+  href: "/learn/social-engineering/vishing",
+},
+{
+  title: "Pretexting and Impersonation",
+  href: "/learn/social-engineering/pretexting",
+},
+{
+  title: "Baiting and Quid Pro Quo",
+  href: "/learn/social-engineering/baiting",
+},
     {
       title: "Workplace and Physical Attacks",
       href: "#",

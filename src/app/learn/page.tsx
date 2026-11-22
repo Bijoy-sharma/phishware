@@ -795,17 +795,15 @@ export default function LearnPage() {
                 return (
                   <Link
 href={
-  module.number === "01"
-    ? "/learn/social-engineering"
-    : module.number === "02"
-      ? "/learn/social-engineering/psychology"
-      : module.number === "03"
-        ? "/learn/social-engineering/phishing"
-        : module.number === "04"
-          ? "/learn/social-engineering/vishing"
-          : module.number === "05"
-            ? "/learn/social-engineering/pretexting"
-            : "#social-engineering"
+  ({
+    "01": "/learn/social-engineering",
+    "02": "/learn/social-engineering/psychology",
+    "03": "/learn/social-engineering/phishing",
+    "04": "/learn/social-engineering/vishing",
+    "05": "/learn/social-engineering/pretexting",
+    "06": "/learn/social-engineering/baiting",
+    "07": "/learn/social-engineering/workplace",
+  } as Record<string, string>)[module.number] ?? "#social-engineering"
 }
   key={module.number}
   className="group block rounded-xl border border-white/[0.08] bg-[#101728] p-5 transition hover:border-violet-400/30 hover:bg-[#131D32] sm:p-6"
