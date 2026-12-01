@@ -5,6 +5,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import {
   ArrowLeft,
   ArrowRight,
+  Shield,
   ShieldAlert,
   ShieldCheck,
   Crosshair,
@@ -912,6 +913,23 @@ export default function CaseStudiesPage() {
 
   return (
     <div className="m8-root min-h-screen bg-[#0f1218] text-white">
+      {/* Top Navigation — consistent with Module 07 */}
+<header className="relative z-20 border-b border-white/[0.06] bg-[#0B101A]">
+  <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-4 px-5 py-4 lg:px-8">
+    <Link
+      href="/learn"
+      className="inline-flex items-center gap-2 text-sm text-slate-400 transition hover:text-amber-400"
+    >
+      <ArrowLeft size={16} />
+      Learning Center
+    </Link>
+
+    <div className="flex items-center gap-2 text-xs font-semibold tracking-[0.16em] text-amber-400">
+      <Shield size={15} />
+      SECURITY AWARENESS SERIES
+    </div>
+  </div>
+</header>
       <style>{`
         .m8-root{background-image:radial-gradient(rgba(255,255,255,.045) 1px,transparent 1px);background-size:22px 22px}
         .m8-reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
