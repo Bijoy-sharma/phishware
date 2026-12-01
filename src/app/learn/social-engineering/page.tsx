@@ -221,7 +221,7 @@ export default function SocialEngineeringLessonPage() {
 },
     {
       title: "Workplace and Physical Attacks",
-      href: "#",
+      href:"/learn/social-engineering/workplace",
     },
     {
       title: "Real-World Case Studies",
