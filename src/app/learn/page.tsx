@@ -803,6 +803,7 @@ href={
     "05": "/learn/social-engineering/pretexting",
     "06": "/learn/social-engineering/baiting",
     "07": "/learn/social-engineering/workplace",
+      "08": "/learn/social-engineering/case-studies",
   } as Record<string, string>)[module.number] ?? "#social-engineering"
 }
   key={module.number}
