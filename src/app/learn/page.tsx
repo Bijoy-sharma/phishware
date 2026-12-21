@@ -311,16 +311,16 @@ const socialEngineeringModules = [
   },
   {
     number: "10",
-    title: "Incident Response and Recovery",
-    duration: "10 min",
+    title: "Phishing Detection & Prevention: Defense in Depth",
+    duration: "15 min",
     description:
-      "Learn what to do when someone interacts with a suspicious message or discloses sensitive information.",
+      "Spot phishing emails and fake websites, and build the layered controls and reporting culture that stop them.",
     details: [
-      "Stop further interaction",
-      "Report the incident immediately",
-      "Secure potentially compromised accounts",
-      "Preserve relevant evidence",
-      "Recovery and follow-up procedures",
+      "Recognizing phishing emails and lookalike domains",
+      "URL inspection and HTTPS myths",
+      "Email filtering and SPF/DKIM/DMARC enforcement",
+      "MFA, passkeys and browser protections",
+      "Reporting culture and awareness programs",
     ],
     icon: ShieldCheck,
   },
@@ -805,6 +805,7 @@ href={
     "07": "/learn/social-engineering/workplace",
       "08": "/learn/social-engineering/case-studies",
       "09": "/learn/social-engineering/incident-response",
+      "10": "/learn/social-engineering/phishing-defense",
   } as Record<string, string>)[module.number] ?? "#social-engineering"
 }
   key={module.number}

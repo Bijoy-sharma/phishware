@@ -232,8 +232,8 @@ export default function SocialEngineeringLessonPage() {
       href: "/learn/social-engineering/incident-response",
     },
     {
-      title: "Incident Response and Recovery",
-      href: "#",
+      title: "Phishing Detection & Prevention",
+      href: "/learn/social-engineering/phishing-defense",
     },
   ].map((module, index) => (
     <Link
