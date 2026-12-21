@@ -225,11 +225,11 @@ export default function SocialEngineeringLessonPage() {
     },
     {
       title: "Real-World Case Studies",
-      href: "#",
+      href: "/learn/social-engineering/case-studies",
     },
     {
-      title: "Detection and Prevention",
-      href: "#",
+      title: "Phishing Incident Response & SOC Investigation",
+      href: "/learn/social-engineering/incident-response",
     },
     {
       title: "Incident Response and Recovery",

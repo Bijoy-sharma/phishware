@@ -296,18 +296,18 @@ const socialEngineeringModules = [
   },
   {
     number: "09",
-    title: "Detection and Prevention",
-    duration: "10 min",
+    title: "Phishing Incident Response & SOC Investigation",
+    duration: "15 min",
     description:
-      "Build a practical defense strategy for recognizing manipulation before taking action.",
+      "Investigate a reported phishing email like a SOC analyst, from header analysis to containment and recovery.",
     details: [
-      "Independent verification",
-      "Recognizing suspicious requests",
-      "Protecting passwords and MFA codes",
-      "Security awareness and reporting",
-      "Organizational prevention controls",
+      "Email header analysis: SPF, DKIM, DMARC and Received chain",
+      "Indicators of Compromise (IOCs)",
+      "Phishing investigation workflow",
+      "Containment, eradication and recovery",
+      "SOC analyst scenarios and assessment",
     ],
-    icon: Eye,
+    icon: Search,
   },
   {
     number: "10",
@@ -804,6 +804,7 @@ href={
     "06": "/learn/social-engineering/baiting",
     "07": "/learn/social-engineering/workplace",
       "08": "/learn/social-engineering/case-studies",
+      "09": "/learn/social-engineering/incident-response",
   } as Record<string, string>)[module.number] ?? "#social-engineering"
 }
   key={module.number}
