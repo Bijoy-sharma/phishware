@@ -1345,13 +1345,21 @@ export default function CaseStudiesPage() {
                 Module 07
               </Link>
 
-              <Link
-                href="/learn"
-                className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-amber-400 to-pink-400 px-5 py-3 text-sm font-bold text-black transition hover:brightness-110"
-              >
-                Back to Curriculum
-                <ArrowRight size={16} />
-              </Link>
+              <div className="flex flex-wrap items-center gap-3">
+                <Link
+                  href="/learn"
+                  className="inline-flex items-center gap-2 rounded-xl border border-white/10 px-5 py-3 text-sm font-semibold text-gray-200 transition hover:bg-white/5"
+                >
+                  Back to Curriculum
+                </Link>
+                <Link
+                  href="/learn/social-engineering/incident-response"
+                  className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-amber-400 to-pink-400 px-5 py-3 text-sm font-bold text-black transition hover:brightness-110"
+                >
+                  Module 09
+                  <ArrowRight size={16} />
+                </Link>
+              </div>
             </div>
           </main>
         </div>
